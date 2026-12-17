@@ -16,6 +16,8 @@ Ward-Beck Systems M648, 1970|3. Wiki page: [M648 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [17 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M648 - DOC - wbsps - promo - mf6 mounting frame - back.jpg](MANUALS/19xx%20-%20M648%20-%20DOC%20-%20wbsps%20-%20promo%20-%20mf6%20mounting%20frame%20-%20back.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
